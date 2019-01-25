@@ -1,3 +1,3 @@
 # Cytrus Wiki
-[Commands](https://github.com/CelestialCrafter/cytrus/wiki/Commands)
+[Commands](https://github.com/CelestialCrafter/cytrus/wiki/Commands)  
 [API](cytrusbot.glitch.me)
